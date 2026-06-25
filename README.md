@@ -36,25 +36,8 @@ python chatbot.py
 
 ## 💻 Sample Output
 
-Simple Chatbot
+<img width="1600" height="816" alt="91b5d354-a11d-460d-8af6-56360f4c4af0" src="https://github.com/user-attachments/assets/afef3fd7-a4c4-4544-aab0-abf2b3c9d51d" />
 
-Type 'bye' to exit
-
-You: hello
-
-Bot: Hi!
-
-You: how are you
-
-Bot: I'm fine, thanks!
-
-You: what is your name
-
-Bot: I am a chatbot.
-
-You: bye
-
-Bot: Goodbye!
 
 ## 📚 Learning Outcomes
 
